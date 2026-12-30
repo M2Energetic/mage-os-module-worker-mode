@@ -1,0 +1,76 @@
+{
+    "\\Magento\\Framework\\View\\Layout\\ScheduledStructure\\Helper": {
+        "counter": 0
+    },
+    "\\Magento\\Csp\\Helper\\CspNonceProvider": {
+        "nonce": ""
+    },
+    "\\Magento\\Csp\\Model\\Collector\\DynamicCollector": {
+        "added": []
+    },
+    "\\Magento\\Theme\\Model\\View\\Design": {
+        "_area": null,
+        "_theme": null
+    },
+    "\\Magento\\Framework\\View\\Asset\\GroupedCollection": {
+        "assets": [],
+        "groups": []
+    },
+    "\\Magento\\Framework\\View\\Design\\Theme\\FlyweightFactory": {
+        "themes": [],
+        "themesByPath": []
+    },
+    "\\Magento\\Webapi\\Controller\\Rest\\InputParamsResolver": {
+        "route": null
+    },
+    "\\Magento\\Framework\\View\\Element\\Template\\File\\Resolver": {
+        "_templateFilesMap": []
+    },
+    "\\Magento\\Framework\\View\\Page\\Layout\\Reader": {
+        "pageLayoutMerge": null
+    },
+    "\\Magento\\Framework\\View\\Layout\\ScheduledStructure": {
+        "scheduledStructure": [],
+        "scheduledData": [],
+        "scheduledElements": [],
+        "scheduledMoves": [],
+        "scheduledRemoves": [],
+        "scheduledPaths": [],
+        "elementsToSort": [],
+        "brokenParent": []
+    },
+    "\\Magento\\Search\\Model\\QueryFactory": {
+        "query": null
+    },
+    "\\Magento\\Catalog\\Helper\\Data": {
+        "_categoryPath": null
+    },
+    "\\Magento\\Catalog\\Model\\Product\\ProductList\\ToolbarMemorizer": {
+        "order": null,
+        "direction": null,
+        "mode": null,
+        "limit": null,
+        "isMemorizingAllowed": null
+    },
+    "\\Magento\\Eav\\Model\\ResourceModel\\Entity\\Attribute": {
+        "storeLabelsCache": []
+    },
+    "\\Magento\\Swatches\\Helper\\Data": {
+        "swatchesCache": []
+    },
+    "\\Smile\\ElasticsuiteCatalog\\Model\\Autocomplete\\Product\\ItemFactory": {
+        "priceRenderer": null
+    },
+    "\\Smile\\ElasticsuiteCatalog\\Model\\ResourceModel\\Product\\Fulltext\\Collection": {
+        "_items": [],
+        "_totalRecords": null,
+        "_isCollectionLoaded": false,
+        "queryResponse": null,
+        "query": null,
+        "filters": [],
+        "queryFilters": [],
+        "facets": [],
+        "isSpellchecked": false,
+        "originalPageSize": false
+    }
+}
